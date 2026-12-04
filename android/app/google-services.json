@@ -1,0 +1,29 @@
+﻿{
+  "project_info": {
+    "project_number": "637983588314",
+    "project_id": "chronos-of-the-nile",
+    "storage_bucket": "chronos-of-the-nile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637983588314:android:65dea5d4bd131069958ae3",
+        "android_client_info": {
+          "package_name": "com.chronosofthenile.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6HlDLtbL8Q_VoqkqDmgV-NtN0ga3q9qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
