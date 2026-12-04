@@ -158,13 +158,7 @@ A useful AI-assisted workflow needs durable context. Steering documents carry pr
 
 We also learned that offline-first and privacy-first choices are architectural choices. They influence data models, service boundaries, error handling, testing, and what the player can reasonably expect from the app. Designing those constraints early made the implementation plan clearer and made Kiro’s assistance more reliable.
 
-## What is next
 
-- Retarget the workspace hooks to Flutter/Dart paths and this spec so test, accessibility, and documentation checks run automatically for this client.
-- Complete the remaining planned feature slices, including weather-aware quest eligibility, offline synchronization, full presentation flows, and end-to-end emulator coverage.
-- Add device-level performance and battery validation for active exploration sessions.
-- Add screenshots and a short demo video showing consent, an active case, the investigation flow, and offline recovery.
-- Conduct a release security/privacy review before any production backend or provider credentials are configured.
 
 ## Local setup
 
